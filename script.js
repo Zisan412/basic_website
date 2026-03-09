@@ -8,6 +8,7 @@ function incrementCart() {
   }
   alert("Product added to cart!");
 }
+/* our website changes is done */
 
 // Add event listeners if elements exist
 document.addEventListener("DOMContentLoaded", () => {
